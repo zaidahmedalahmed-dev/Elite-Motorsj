@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Motors | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>ELITE MOTORS</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#cars">Cars</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero">
+    <h1>Find Your Perfect Used Car</h1>
+    <p>Quality cars at affordable prices.</p>
+    <a href="#cars" class="btn">Explore Cars</a>
+</section>
+
+<section id="cars">
+    <h2>Available Cars</h2>
+    <div class="car-list">
+        <div class="car">
+            <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=600" alt="BMW car">
+            <h3>BMW 5 Series</h3>
+            <p>Year: 2022 | Automatic</p>
+            <p class="price">$35,000</p>
+        </div>
+
+        <div class="car">
+            <img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?w=600" alt="Porsche car">
+            <h3>Porsche 911</h3>
+            <p>Year: 2021 | Automatic</p>
+            <p class="price">$68,000</p>
+        </div>
+
+        <div class="car">
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600" alt="SUV car">
+            <h3>Range Rover</h3>
+            <p>Year: 2023 | Automatic</p>
+            <p class="price">$42,000</p>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <p>Car sales, vehicle inspection and customer support.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required>
+
+        <label for="userMessage">Message</label>
+        <textarea id="userMessage" name="message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="message" aria-live="polite"></p>
+    <address>
+        Address: YOUR REAL ADDRESS<br>
+        Phone: YOUR REAL PHONE NUMBER
+    </address>
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Elite Motors. All Rights Reserved.</p>
+</footer>
+
+<script src="js/java.js"></script>
+</body>
+</html>
